@@ -1,10 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
-    <description>This permission set is needed to allow Agentforce to perform long running actions like using Perplexity API for deep account research</description>
+    <classAccesses>
+        <apexClass>Agentforce_Account_Research_Flow_Starter</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>Agentforce_Account_Research_w_Perplexity</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>Start_Agentforce_Account_Research_Flow</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Grants least-privilege runtime access for the Account Research Agentforce actions, flows, Apex, object records, and Perplexity credential principal.</description>
     <externalCredentialPrincipalAccesses>
         <enabled>true</enabled>
         <externalCredentialPrincipal>Perplexity_API_EC-API_Key</externalCredentialPrincipal>
     </externalCredentialPrincipalAccesses>
+    <flowAccesses>
+        <enabled>true</enabled>
+        <flow>Agentforce_Account_Research_Report_Creator_Flow</flow>
+    </flowAccesses>
+    <flowAccesses>
+        <enabled>true</enabled>
+        <flow>Agentforce_Account_Research_Report_Creator_Maintain_Most_Recent_Flag</flow>
+    </flowAccesses>
+    <flowAccesses>
+        <enabled>true</enabled>
+        <flow>Agentforce_Account_Research_Task</flow>
+    </flowAccesses>
     <hasActivationRequired>false</hasActivationRequired>
+    <objectPermissions>
+        <allowCreate>true</allowCreate>
+        <allowDelete>false</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>Account_Research_Report__c</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>false</allowCreate>
+        <allowDelete>false</allowDelete>
+        <allowEdit>false</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>Account</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>false</allowCreate>
+        <allowDelete>false</allowDelete>
+        <allowEdit>false</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>Contact</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
     <label>Agentforce Account Research</label>
 </PermissionSet>
