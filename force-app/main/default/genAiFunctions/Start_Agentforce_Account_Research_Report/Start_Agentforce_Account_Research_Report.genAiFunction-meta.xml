@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Enqueues the Agentforce_Account_Research_Report_Creator_Flow for the given Account Id and returns a confirmation message.</description>
+    <developerName>Start_Agentforce_Account_Research_Report</developerName>
+    <invocationTarget>Agentforce_Account_Research_Flow_Starter</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <masterLabel>Start Agentforce Account Research Report</masterLabel>
+    <progressIndicatorMessage>Starting Research...</progressIndicatorMessage>
+</GenAiFunction>
